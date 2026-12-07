@@ -1,0 +1,14 @@
+{
+  "port": 38474,
+  "projects": [
+    { "id": "local", "name": "Local workspace" },
+    {
+      "id": "example-project",
+      "name": "Example project",
+      "repository": "/path/to/your/repository",
+      "snapshotFile": "examples/snapshot.json",
+      "evidenceDirectory": "/path/to/your/evidence",
+      "codex": { "statusFile": "examples/codex-status.json" }
+    }
+  ]
+}

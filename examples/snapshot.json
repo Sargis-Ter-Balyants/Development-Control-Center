@@ -1,0 +1,8 @@
+{
+  "tasks": [{ "id": "DOC-1", "title": "Review setup guide", "status": "In review", "summary": "Check the installation steps on a fresh machine." }],
+  "activity": [{ "time": "2026-01-04T09:00:00Z", "source": "QA", "level": "info", "message": "Documentation preview checked." }],
+  "decisions": [{ "id": "D-1", "title": "Choose the supported Node version", "status": "Resolved", "summary": "Require Node 24 or later." }],
+  "reviews": [{ "id": "R-1", "title": "Setup guide review", "status": "In review", "summary": "Installation and first run verified.", "checks": [{ "title": "Fresh install", "status": "Passed" }] }],
+  "history": [{ "id": "H-1", "title": "Draft setup guide", "status": "Done", "time": "2026-01-03T16:00:00Z" }],
+  "evidence": [{ "id": "setup-preview", "title": "Setup guide preview", "summary": "First-run screenshots", "file": "setup-preview.png" }]
+}

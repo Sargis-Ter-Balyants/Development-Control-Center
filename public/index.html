@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Development Control Center</title>
+  <link rel="stylesheet" href="/dashboard.css">
+  <script type="module" src="/dashboard.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="masthead">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">✦</span><span>Control <span class="accent">Center</span><small>DEVELOPMENT WORKSPACE</small></span></div>
+    <div class="header-actions" id="header-actions" hidden>
+      <span class="pill muted" id="stream-status" role="status">Events connecting</span>
+      <button id="sign-out" class="quiet">Sign out</button>
+    </div>
+  </header>
+  <main id="main-content" tabindex="-1">
+    <section class="login panel" id="login" hidden>
+      <h1>Owner sign-in</h1>
+      <p>Generate a one-time code in your local terminal.</p>
+      <code>npm run --silent login</code>
+      <form id="login-form">
+        <label for="login-code">Sign-in code</label>
+        <input id="login-code" type="password" required maxlength="64" autocomplete="off" spellcheck="false">
+        <button class="primary">Sign in</button>
+        <p id="login-status" role="status"></p>
+      </form>
+    </section>
+    <div id="workspace" hidden>
+      <div class="page-heading">
+        <div><h1>Development Control Center</h1><p id="project-caption">Local monitoring</p></div>
+        <div class="project-controls">
+          <label for="project-picker">Project</label>
+          <div class="row"><select id="project-picker"></select><button id="refresh">Refresh</button></div>
+        </div>
+      </div>
+      <p id="demo-notice" class="notice demo-notice" hidden><strong>Demonstration data.</strong> These are sample tasks, checks, screenshots and resource readings.</p>
+      <nav aria-label="Dashboard sections" class="tabs">
+        <button type="button" data-view="overview" aria-current="page">Overview</button>
+        <button type="button" data-view="activity">Activity</button>
+        <button type="button" data-view="tasks">Tasks</button>
+        <button type="button" data-view="decisions">Decisions<span id="decision-count" class="count" hidden></span></button>
+        <button type="button" data-view="review">Review</button>
+        <button type="button" data-view="git">Git changes</button>
+        <button type="button" data-view="evidence">Evidence</button>
+        <button type="button" data-view="history">History</button>
+        <button type="button" data-view="resources">System resources</button>
+        <button type="button" data-view="settings">Settings</button>
+      </nav>
+      <p id="action-feedback" role="status" hidden></p>
+      <section id="view-content" class="view" aria-label="Overview"></section>
+    </div>
+  </main>
+</body>
+</html>

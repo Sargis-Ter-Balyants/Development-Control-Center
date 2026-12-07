@@ -1,0 +1,12 @@
+{
+  "name": "development-control-center",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node main.mjs",
+    "login": "node main.mjs login",
+    "test": "node --test"
+  }
+}

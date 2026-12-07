@@ -1,0 +1,176 @@
+{
+  "node": "v26.13.1",
+  "browser": "159.0.8154.6",
+  "arch": "arm64",
+  "os": "darwin",
+  "totalMemoryGiB": 8,
+  "idleWithBrowser": {
+    "elapsedMs": 30288,
+    "samples": [
+      {
+        "rssKiB": 64256,
+        "cpuPercent": 0,
+        "cumulativeCPU": "0:00.09"
+      },
+      {
+        "rssKiB": 64176,
+        "cpuPercent": 0,
+        "cumulativeCPU": "0:00.09"
+      },
+      {
+        "rssKiB": 64176,
+        "cpuPercent": 0,
+        "cumulativeCPU": "0:00.09"
+      },
+      {
+        "rssKiB": 42432,
+        "cpuPercent": 0,
+        "cumulativeCPU": "0:00.09"
+      },
+      {
+        "rssKiB": 35408,
+        "cpuPercent": 0,
+        "cumulativeCPU": "0:00.09"
+      },
+      {
+        "rssKiB": 33760,
+        "cpuPercent": 0.1,
+        "cumulativeCPU": "0:00.09"
+      },
+      {
+        "rssKiB": 33760,
+        "cpuPercent": 0,
+        "cumulativeCPU": "0:00.09"
+      },
+      {
+        "rssKiB": 33760,
+        "cpuPercent": 0,
+        "cumulativeCPU": "0:00.09"
+      },
+      {
+        "rssKiB": 28896,
+        "cpuPercent": 0,
+        "cumulativeCPU": "0:00.09"
+      },
+      {
+        "rssKiB": 28048,
+        "cpuPercent": 0,
+        "cumulativeCPU": "0:00.09"
+      },
+      {
+        "rssKiB": 28048,
+        "cpuPercent": 0,
+        "cumulativeCPU": "0:00.09"
+      },
+      {
+        "rssKiB": 28048,
+        "cpuPercent": 0,
+        "cumulativeCPU": "0:00.09"
+      },
+      {
+        "rssKiB": 28000,
+        "cpuPercent": 0,
+        "cumulativeCPU": "0:00.09"
+      },
+      {
+        "rssKiB": 27968,
+        "cpuPercent": 0,
+        "cumulativeCPU": "0:00.09"
+      },
+      {
+        "rssKiB": 27968,
+        "cpuPercent": 0,
+        "cumulativeCPU": "0:00.09"
+      },
+      {
+        "rssKiB": 27968,
+        "cpuPercent": 0,
+        "cumulativeCPU": "0:00.09"
+      },
+      {
+        "rssKiB": 25648,
+        "cpuPercent": 0,
+        "cumulativeCPU": "0:00.09"
+      },
+      {
+        "rssKiB": 25536,
+        "cpuPercent": 0,
+        "cumulativeCPU": "0:00.09"
+      },
+      {
+        "rssKiB": 25472,
+        "cpuPercent": 0,
+        "cumulativeCPU": "0:00.09"
+      },
+      {
+        "rssKiB": 23376,
+        "cpuPercent": 0,
+        "cumulativeCPU": "0:00.09"
+      },
+      {
+        "rssKiB": 23168,
+        "cpuPercent": 0,
+        "cumulativeCPU": "0:00.09"
+      },
+      {
+        "rssKiB": 23024,
+        "cpuPercent": 0,
+        "cumulativeCPU": "0:00.09"
+      },
+      {
+        "rssKiB": 22944,
+        "cpuPercent": 0,
+        "cumulativeCPU": "0:00.09"
+      },
+      {
+        "rssKiB": 21440,
+        "cpuPercent": 0,
+        "cumulativeCPU": "0:00.09"
+      },
+      {
+        "rssKiB": 20912,
+        "cpuPercent": 0,
+        "cumulativeCPU": "0:00.09"
+      },
+      {
+        "rssKiB": 25136,
+        "cpuPercent": 0.4,
+        "cumulativeCPU": "0:00.09"
+      },
+      {
+        "rssKiB": 19056,
+        "cpuPercent": 0,
+        "cumulativeCPU": "0:00.09"
+      },
+      {
+        "rssKiB": 19872,
+        "cpuPercent": 0,
+        "cumulativeCPU": "0:00.09"
+      },
+      {
+        "rssKiB": 18128,
+        "cpuPercent": 0,
+        "cumulativeCPU": "0:00.09"
+      },
+      {
+        "rssKiB": 18128,
+        "cpuPercent": 0,
+        "cumulativeCPU": "0:00.09"
+      },
+      {
+        "rssKiB": 18128,
+        "cpuPercent": 0,
+        "cumulativeCPU": "0:00.09"
+      }
+    ]
+  },
+  "desktop": "1440x1000",
+  "mobile": "390x844",
+  "axeChecks": [
+    "Desktop overview",
+    "Mobile overview",
+    "Mobile evidence"
+  ],
+  "unexpectedPageErrors": [],
+  "externalBrowserRequests": []
+}
